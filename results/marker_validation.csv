@@ -1,0 +1,7 @@
+cancer,top_shap_genes,known_role,doi
+PRAD,"KLK3, ACPP, NKX3-1, HOXB13","PSA, PSAP, NKX3.1, HOXB13 prostate stains",10.3390/ijms18061151
+LUAD,"NKX2-1, SFTPB, SFTPA1","TTF-1 and surfactant proteins, lung adeno markers",10.1038/sj.bjc.6600879
+COAD,CDH17,"Intestine-restricted cadherin, 96% of CRC positive",10.1038/modpathol.2008.107
+KIRC,"PAX8, CDH16","Renal origin markers, 96.8% specific combined",10.1007/s00428-024-03872-y
+KIRC,FXYD2,Kidney distal tubule gene,10.1038/modpathol.2012.202
+BRCA,"TRPS1, GATA3",Breast-specific marker found via TCGA mining,10.1038/s41379-020-00692-8
