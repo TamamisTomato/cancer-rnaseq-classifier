@@ -1,0 +1,15 @@
+name: cancer-rnaseq
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - xgboost
+  - jupyter
+  - numpy
+  - matplotlib
+  - scikit-learn
+  - seaborn
+  - pandas
+  - shap
+  - umap-learn
+prefix: C:\Users\Naoko\miniconda3\envs\cancer-rnaseq
